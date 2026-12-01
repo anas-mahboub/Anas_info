@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anas Mahboub | Links</title>
+<link href="https://fonts.googleapis.com/css2?family=Galada&family=Cairo:wght@400;700;900&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--a:#0b8a78;--b:#044e3b;--c:#011411;--fg:#fff;--soft:#ffffffbf;--line:#ffffff33;--pink:#fbcfe8;--ink:#011d17;--name:#fff}
+[data-theme=light]{--a:#fffdf8;--b:#f6f1e7;--c:#e9e2d3;--fg:#0a1f1a;--soft:#0a1f1abf;--line:#0a1f1a33;--pink:#f7b9db;--name:#06433a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100svh;background:radial-gradient(circle at 70% 20%,var(--a),var(--b) 50%,var(--c));color:var(--fg);font-family:Onest,Cairo,sans-serif;overflow-x:hidden}
+[dir=rtl] body{font-family:Cairo,sans-serif}
+#load{position:fixed;inset:0;z-index:9;background:#06433a;color:#fff;display:grid;place-content:center;font:2.6rem Galada;transition:transform .8s cubic-bezier(.7,0,.2,1)}
+#load.done{transform:translateY(-105%)}
+#bub{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#bub i{position:absolute;bottom:-3rem;border:1px solid var(--line);border-radius:50%;animation:up linear infinite}
+@keyframes up{to{transform:translate(2rem,-112vh)}}
+main{position:relative;max-width:62rem;margin:auto;padding:1.2rem 1.4rem 2rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{font:1.6rem Galada}
+button{font:inherit;font-size:.85rem;color:inherit;background:none;border:1px solid var(--line);border-radius:99px;padding:.45rem .9rem;margin-inline-start:.4rem;cursor:pointer}
+button:hover{background:var(--pink);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;margin-top:3.5rem;align-items:start}
+h1{font:400 clamp(4.4rem,12vw,8rem)/1 Galada;color:var(--name);transform:rotate(-3deg)}
+[dir=rtl] h1{font:900 clamp(3.4rem,10vw,6rem)/1.35 Cairo}
+.role{margin-top:1.5rem;font-size:1.2rem;font-weight:600}
+.bio{margin-top:.6rem;color:var(--soft);line-height:1.7;max-width:26rem}
+.term{direction:ltr;margin-top:1.8rem;background:#02100ee8;color:#bff5e0;border-radius:1rem;padding:1rem;font:.8rem/1.8 ui-monospace,Consolas,monospace;transform:rotate(1.2deg);box-shadow:0 18px 40px #0004}
+.term b{color:#fbcfe8}
+.term span{display:inline-block;width:.5em;height:1em;background:#bff5e0;vertical-align:-.15em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+h2{font:400 2.2rem Galada;margin-bottom:.8rem}
+[dir=rtl] h2{font:700 1.6rem Cairo}
+.link{display:flex;align-items:baseline;gap:1rem;padding:1.4rem .8rem;border-top:1px dashed var(--line);color:inherit;text-decoration:none;transition:.25s}
+.link:last-child{border-bottom:1px dashed var(--line)}
+.link:hover,.link:focus-visible{background:var(--pink);color:var(--ink);padding-inline-start:1.4rem;border-radius:1rem}
+.link small{font-size:.8rem;opacity:.7}
+.link strong{font-size:1.7rem;font-weight:500}
+.link div{display:flex;flex-direction:column;gap:.2rem}
+.arr{margin-inline-start:auto;align-self:center;font-size:1.5rem}
+[dir=rtl] .arr{transform:scaleX(-1)}
+footer{margin-top:3.5rem;font-size:.85rem;color:var(--soft)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;margin-top:2.5rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="load">Anas Mahboub</div>
+<div id="bub" aria-hidden="true"></div>
+<main>
+<header><span class="logo" dir="ltr">Anas</span><div><button id="theme" type="button">Light</button><button id="lang" type="button">العربية</button></div></header>
+<div class="hero">
+<section>
+<h1 data-ar="أنس محبوب">Anas<br>Mahboub</h1>
+<p class="role" data-ar="مطوّر ويب ومهتم بالأمن السيبراني">Web developer, into cybersecurity</p>
+<p class="bio" data-ar="أبني مواقع بإيدي، وأتعلّم كالي لينكس والشبكات خطوة بخطوة.">I build websites by hand and I'm learning Kali Linux and networking one step at a time.</p>
+<div class="term" aria-hidden="true"><b>kali@anas:~$</b> whoami<br>anas<br><b>kali@anas:~$</b> ls skills/<br>html css javascript networking<br><b>kali@anas:~$</b> <span></span></div>
+</section>
+<nav>
+<h2 data-ar="تلاقيني هنا">Find me here</h2>
+<a class="link" href="https://www.instagram.com/anas_mahboub215/" target="_blank" rel="noopener"><small>01</small><div><strong data-ar="إنستغرام">Instagram</strong><small dir="ltr">@anas_mahboub215</small></div><span class="arr">→</span></a>
+<a class="link" href="https://www.tiktok.com/@anast5793" target="_blank" rel="noopener"><small>02</small><div><strong data-ar="تيك توك">TikTok</strong><small dir="ltr">@anast5793</small></div><span class="arr">→</span></a>
+<a class="link" href="https://www.facebook.com/share/1EANdT6wC8/" target="_blank" rel="noopener"><small>03</small><div><strong data-ar="فيسبوك">Facebook</strong><small dir="ltr">facebook.com</small></div><span class="arr">→</span></a>
+<a class="link" href="https://discord.gg/gdQGtur8" target="_blank" rel="noopener"><small>04</small><div><strong data-ar="ديسكورد">Discord</strong><small dir="ltr" data-ar="انضم إلى سيرفري">Join my server</small></div><span class="arr">→</span></a>
+<h2 style="margin-top:2.2rem" data-ar="تواصل معي">Get in touch</h2>
+<a class="link" href="https://wa.me/201069793562" target="_blank" rel="noopener"><small>05</small><div><strong data-ar="واتساب">WhatsApp</strong><small dir="ltr">+20 106 979 3562</small></div><span class="arr">→</span></a>
+<a class="link" href="https://t.me/+201069793562" target="_blank" rel="noopener"><small>06</small><div><strong data-ar="تيليجرام">Telegram</strong><small dir="ltr">+20 106 979 3562</small></div><span class="arr">→</span></a>
+<a class="link" href="tel:+201069793562"><small>07</small><div><strong data-ar="اتصال">Call</strong><small dir="ltr">+20 106 979 3562</small></div><span class="arr">→</span></a>
+<a class="link" href="mailto:anasislamm11@gmail.com"><small>08</small><div><strong data-ar="بريد إلكتروني">Email</strong><small dir="ltr">anasislamm11@gmail.com</small></div><span class="arr">→</span></a>
+<h2 style="margin-top:2.2rem" data-ar="سيرتي الذاتية">My CV</h2>
+<a class="link" href="https://anas-mahboub.github.io/CV_Platform/" target="_blank" rel="noopener"><small>09</small><div><strong data-ar="الموقع والسيرة الذاتية">Portfolio &amp; CV</strong><small dir="ltr" data-ar="anas-mahboub.github.io">anas-mahboub.github.io</small></div><span class="arr">→</span></a>
+</nav>
+</div>
+<footer data-ar="صُنع بواسطة أنس محبوب">Made by Anas Mahboub</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),root=document.documentElement;
+setTimeout(()=>$('#load').classList.add('done'),900);
+for(let i=0;i<14;i++){const b=document.createElement('i'),w=8+Math.random()*28;b.style.cssText=`width:${w}px;height:${w}px;left:${Math.random()*95}%;animation-duration:${9+Math.random()*10}s;animation-delay:-${Math.random()*15}s`;$('#bub').append(b)}
+const items=[...document.querySelectorAll('[data-ar]')];items.forEach(e=>e.dataset.en=e.innerHTML);
+let ar=false,light=matchMedia('(prefers-color-scheme: light)').matches;
+try{const t=localStorage.getItem('theme');if(t)light=t==='light'}catch(e){}
+function paint(){root.dataset.theme=light?'light':'dark';root.lang=ar?'ar':'en';root.dir=ar?'rtl':'ltr';items.forEach(e=>e.innerHTML=e.dataset[ar?'ar':'en']);$('#lang').textContent=ar?'English':'العربية';$('#theme').textContent=light?(ar?'داكن':'Dark'):(ar?'فاتح':'Light')}
+$('#lang').onclick=()=>{ar=!ar;paint()};
+$('#theme').onclick=()=>{light=!light;try{localStorage.setItem('theme',light?'light':'dark')}catch(e){}paint()};
+paint();
+</script>
+</body>
+</html>
